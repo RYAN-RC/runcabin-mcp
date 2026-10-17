@@ -21,15 +21,63 @@ Give your AI assistant the power to put real websites online. RunCabin is a **re
 
 ## Tools
 
+25 tools. Every tool carries MCP annotations (read-only, destructive, open-world,
+idempotent), so your client can ask before anything that changes a live site.
+
+**Build and publish**
+
 | Tool | What it does |
 |---|---|
-| `cabin_create_site` | Create a site from HTML/content |
-| `cabin_deploy` | Deploy/update a site (returns the live URL) |
+| `cabin_build_guide` | RunCabin's site-building guide: what the host serves, size limits, forms, page basics, current prices |
+| `cabin_publish` | Create and publish a site in one call (or re-publish an existing one at its current URL); returns the live URL and checks on what the page is missing |
+| `cabin_create_site` | Create an empty site (nothing public yet) |
+| `cabin_deploy` | Deploy new content to an existing site |
 | `cabin_deploy_status` | Check a deployment's status |
+| `cabin_upload_asset` | Host an image, font or large data file on a site, fetched from a public HTTPS URL |
+
+**Read and check**
+
+| Tool | What it does |
+|---|---|
 | `cabin_list_sites` | List your sites |
-| `cabin_check_domain` | Domain availability + price (free) |
-| `cabin_attach_domain` | Start custom-domain attach (returns a human checkout link) |
-| `cabin_domain_status` | Custom-domain provisioning status |
+| `cabin_get_site` | Read a site's current content and file list |
+| `cabin_get_file` | Read one file from a site |
+| `cabin_site_health` | Is the site serving, are its forms wired, plus its visitor counts |
+
+**Previews and history**
+
+| Tool | What it does |
+|---|---|
+| `cabin_deploy_preview` | Stage a preview at its own URL without touching the live site (anyone with the link can open it; kept out of search) |
+| `cabin_promote` | Make a preview the live site |
+| `cabin_list_deployments` | List a site's deployment history |
+| `cabin_rollback` | Make an earlier deployment live again |
+| `cabin_delete_site` | Take a site off the web |
+
+**Forms**
+
+| Tool | What it does |
+|---|---|
+| `cabin_create_form` | Add a working contact form; submissions are stored and can be emailed to the owner |
+| `cabin_list_submissions` | Read the messages people sent through the site's forms |
+
+**Domains and email**
+
+| Tool | What it does |
+|---|---|
+| `cabin_get_pricing` | Current prices, the purchase terms, and where sites are hosted |
+| `cabin_check_domain` | Domain availability and price (free, no charge) |
+| `cabin_attach_domain` | Buy a domain or connect one you own (returns a checkout link the human opens and pays) |
+| `cabin_domain_status` | Custom-domain setup status |
+| `cabin_setup_email_forwarding` | An address at the owner's domain (e.g. hello@yourdomain.com) that forwards to their inbox |
+| `cabin_add_txt_record` | Add a verification TXT record (Google Search Console, Stripe, Meta and similar) to a domain bought through RunCabin |
+
+**Feedback**
+
+| Tool | What it does |
+|---|---|
+| `cabin_send_user_feedback` | Send the person's own words to the RunCabin team |
+| `cabin_send_agent_feedback` | Let the agent report a confusing reply or a missing option to the RunCabin team |
 
 ## Connect
 
