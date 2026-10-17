@@ -15,7 +15,7 @@ Give your AI assistant the power to put real websites online. RunCabin is a **re
 - **A live URL in one tool call** - deploys a site to a free `*.sites.runcabin.com`
   subdomain over HTTPS. No DNS wait, no certificate wait, no payment.
 - **A real domain when you're ready** - checks availability and price for free, then
-  hands the human a checkout link. Custom-domain hosting is $19.99/mo.
+  hands the human a checkout link. Custom-domain hosting is $4.99 a month or $47.99 a year.
 - **The AI never spends your money** - anything paid happens on RunCabin's own
   checkout page, reviewed and approved by the human. Tools only ever return links.
 
