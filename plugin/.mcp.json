@@ -1,0 +1,6 @@
+{
+  "runcabin": {
+    "type": "http",
+    "url": "https://runcabin.com/mcp"
+  }
+}

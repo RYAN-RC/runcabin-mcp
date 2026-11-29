@@ -1,0 +1,20 @@
+{
+  "name": "runcabin",
+  "displayName": "RunCabin",
+  "version": "1.0.0",
+  "description": "Publish, change and host small-business websites from Claude with RunCabin's MCP server, and plan a website with RunCabin's website planner.",
+  "author": {
+    "name": "RunCabin",
+    "email": "hello@runcabin.com",
+    "url": "https://runcabin.com"
+  },
+  "homepage": "https://runcabin.com/agents",
+  "repository": "https://github.com/RYAN-RC/runcabin-mcp",
+  "license": "MIT",
+  "keywords": ["website", "hosting", "small business", "contact forms", "custom domain", "mcp"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://runcabin.com/connect",
+  "supportUrl": "https://runcabin.com/connect",
+  "privacyPolicyUrl": "https://runcabin.com/privacy",
+  "termsOfServiceUrl": "https://runcabin.com/terms"
+}
